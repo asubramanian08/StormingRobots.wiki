@@ -1,6 +1,7 @@
 ## Welcome to the StormingRobots wiki!
 Everything that is here is from what Ms. Mabrey taught me (in C). I learned the basics of computational thinking along with C.
 
+I started during the start of the school year in 2018 and have been continuing ever since.
 ### Format
 Each folder is divided by weeks.
 
