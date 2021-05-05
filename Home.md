@@ -14,4 +14,6 @@ Sometimes things folders like that are continuations might come up because of th
 (Although it often changes) The questions and exercises are on the [CS modules](https://www.stormingrobots.com/prod/tutorial/index.html#csModules).
 
 ### [C++ class](https://github.com/asubramanian08/C-plus-plus)
-This class is taught by Mr. Mabrey where I learned things like classes, STL, and Iterations. The p
+_This is instead of adding a wiki in the C-plus-plus repos._
+
+This class is taught by Mr. Mabrey where I learned things like classes, STL, and Iterations. [The book](https://github.com/asubramanian08/C-plus-plus/blob/master/C%2B%2B%20Primer%20Plus.pdf) he teaches off of is in that repository.
